@@ -13,3 +13,5 @@ When connecting to an AWS EC2 instance with SSH, you need to set the correct per
    ```powershell
    icacls "C:\Users\YourUser\Downloads\my-key.pem" /inheritance:r
    icacls "C:\Users\YourUser\Downloads\my-key.pem" /grant:r "%USERNAME%:R"
+Alternative with GUI
+go to desired file "key.pem" and then right click > properties > security > then we have to remove permmissons from other users and add current user and apply save 
